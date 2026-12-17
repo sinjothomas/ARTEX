@@ -7,6 +7,11 @@ findings and facts:
 - **attack**: MITRE ATT&CK Enterprise techniques (706 entries).
 - **wstg**: OWASP Web Security Testing Guide tests (133 entries).
 - **cwe**: MITRE Common Weakness Enumeration weaknesses (956 entries).
+- **atlas**: MITRE ATLAS (AI Systems) techniques (170 entries).
+- **mobile**: MITRE ATT&CK for Mobile techniques (125 entries).
+- **ics**: MITRE ATT&CK for ICS techniques (104 entries).
+- **owasp-llm**: OWASP Top 10 for LLM Applications 2025 (10 entries).
+- **capec**: MITRE CAPEC attack patterns (615 entries).
 
 Each entry carries an id, a name, a category (tactics, WSTG category or CWE
 abstraction), a short description capped by the build script, a `truncated` flag
@@ -22,6 +27,11 @@ licenses. They are not covered by the repository's AGPL-3.0 license.
 | attack | MITRE ATT&CK Terms of Use | https://github.com/mitre-attack/attack-stix-data |
 | wstg | CC-BY-SA-4.0 | https://github.com/OWASP/wstg |
 | cwe | MITRE CWE Terms of Use | https://cwe.mitre.org/data/csv/1000.csv |
+| atlas | MITRE ATLAS Terms of Use | https://github.com/mitre-atlas/atlas-navigator-data |
+| mobile | MITRE ATT&CK Terms of Use | https://github.com/mitre-attack/attack-stix-data |
+| ics | MITRE ATT&CK Terms of Use | https://github.com/mitre-attack/attack-stix-data |
+| owasp-llm | CC-BY-SA-4.0 | https://github.com/AttackForge/TestSuites |
+| capec | CAPEC Terms of Use | https://github.com/mitre/cti |
 
 See [NOTICE](NOTICE) and [licenses/](licenses/) for the attribution and the
 license texts. The WSTG descriptions are shortened; IDs, names and references
@@ -29,7 +39,7 @@ are unchanged.
 
 ## Files
 
-- `data/attack.json`, `data/wstg.json`, `data/cwe.json`: the embedded entries.
+- `data/attack.json`, `data/wstg.json`, `data/cwe.json`, `data/atlas.json`, `data/mobile.json`, `data/ics.json`, `data/owasp-llm.json`, `data/capec.json`: the embedded entries.
 - `data/sources.json`: source URL, license, retrieval date, source SHA-256 and
   entry count for each file.
 - `licenses/`: the license texts.

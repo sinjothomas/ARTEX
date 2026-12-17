@@ -23,5 +23,36 @@ MITRE CWE
   Terms: knowledge/licenses/CWE-TERMS.txt
   Source: https://cwe.mitre.org/data/csv/1000.csv
 
+MITRE ATLAS (AI Systems)
+  Copyright © 2026 The MITRE Corporation. This work is reproduced and
+  distributed with the permission of The MITRE Corporation.
+  License: knowledge/licenses/ATLAS-LICENSE.txt
+  Source: https://github.com/mitre-atlas/atlas-navigator-data
+
+MITRE ATT&CK for Mobile
+  Copyright © 2026 The MITRE Corporation. This work is reproduced and
+  distributed with the permission of The MITRE Corporation.
+  License: knowledge/licenses/MOBILE-LICENSE.txt
+  Source: https://github.com/mitre-attack/attack-stix-data
+
+MITRE ATT&CK for ICS
+  Copyright © 2026 The MITRE Corporation. This work is reproduced and
+  distributed with the permission of The MITRE Corporation.
+  License: knowledge/licenses/ICS-LICENSE.txt
+  Source: https://github.com/mitre-attack/attack-stix-data
+
+OWASP Top 10 for LLM Applications 2025
+  Copyright © OWASP Foundation. Licensed under CC-BY-SA-4.0.
+  Changes: descriptions are shortened for tool output; ids, names and
+  references are unchanged.
+  License: knowledge/licenses/OWASP-LLM-LICENSE.txt
+  Source: https://github.com/AttackForge/TestSuites
+
+MITRE CAPEC
+  Copyright © 2026 The MITRE Corporation. This work is reproduced and
+  distributed with the permission of The MITRE Corporation.
+  License: knowledge/licenses/CAPEC-LICENSE.txt
+  Source: https://github.com/mitre/cti
+
 The canonical text and the full license terms are at the URL in each entry and
 in knowledge/licenses/.
