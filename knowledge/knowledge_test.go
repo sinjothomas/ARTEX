@@ -43,6 +43,11 @@ func TestSearchExactIDEntries(t *testing.T) {
 		{"attack", "T1190", "Exploit Public-Facing Application"},
 		{"wstg", "WSTG-ATHN-01", "Default Credentials"},
 		{"cwe", "CWE-79", "Improper Neutralization of Input During Web Page Generation"},
+		{"atlas", "AML.T0051", "LLM Prompt Injection"},
+		{"mobile", "T1398", "Boot or Logon Initialization Scripts"},
+		{"ics", "T0800", "Activate Firmware Update Mode"},
+		{"owasp-llm", "LLM01", "Prompt Injection"},
+		{"capec", "CAPEC-1", "Accessing Functionality Not Properly Constrained by ACLs"},
 	}
 	for _, c := range cases {
 		matches, _, err := p.Search(c.source, c.id, 1)
